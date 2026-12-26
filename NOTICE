@@ -1,0 +1,16 @@
+K39 Print
+Copyright (C) 2026 Công ty TNHH Công Nghệ Tin Học K39
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General
+Public License as published by the Free Software Foundation, either version 3 of the License, or (at your
+option) any later version. It is distributed WITHOUT ANY WARRANTY. See LICENSE.
+
+Includes or follows:
+- ESC/P-R command layout and run-length coding from "Epson Inkjet Printer Driver (ESC/P-R)" 1.8.9,
+  Copyright (c) 2009 Seiko Epson Corporation, GPL version 2 or later. Used in src/vn/k39/inzy909/EscPr.java
+  and test/escpr_check.py. https://github.com/vmartins/epson-inkjet-printer-escpr
+- ZXing core 3.5.3 (libs/core-3.5.3.jar), Copyright ZXing authors, Apache License 2.0
+  (LICENSES/Apache-2.0.txt). https://github.com/zxing/zxing
+
+The K39 name and logo are trademarks of the company. The license above does not grant the right to use them
+for your own product: replace them if you distribute a modified version.
